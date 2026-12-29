@@ -1,18 +1,22 @@
-<a href="https://tejaspinjala.github.io/"><img src="art/range.svg" width="100%" alt="Tejas Pinjala. I build AI you can trust with real work. My last 12 months on GitHub, drawn as a mountain range."></a>
+<a href="https://tejaspinjala.github.io/"><img src="art/range.svg" width="100%" alt="Tejas Pinjala. I use AI to make slow work fast. My last 12 months on GitHub, drawn as a mountain range."></a>
 
 <p align="center"><b><a href="https://tejaspinjala.github.io/">Portfolio</a></b> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/tejaspinjala/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:tejas.pinjala@gmail.com">Email</a> &nbsp;·&nbsp; Dallas, TX</p>
 
-I build agents, document pipelines, search, voice and vision. At SignaPay, one of those pipelines saves **dozens of hours of typing every day**. It handles hundreds of applications a week, more than ten times faster than by hand, and anything it isn't sure about goes to a person.
+I build tools that take the repetitive parts off people's hands: agents, document pipelines, search, voice and vision. I'm a software developer at SignaPay, and the creator of [Tula Auth](https://github.com/Tula-Solutions/tula-auth-and-user-management), an open-source login system.
 
 My [portfolio](https://tejaspinjala.github.io/) has a small neural network running in the page. Ask it about me, then look inside and watch it decide.
 
-### How I ship AI
+### Tula Auth
 
-1. **Sort first.** Know what a document is before reading it.
-2. **Show the source.** Every answer says where it came from.
-3. **Check with plain maths.** Checksums and schemas catch what a model won't.
-4. **Unsure goes to a person.** A model's doubt is useful, so route on it.
-5. **Measure, then trust.** Set the bar with real feedback, and keep a kill switch.
+Sign-up and login for any app, with the accounts kept in your own database. Passwords, passkeys, social logins, two-step codes and company single sign-on. It's an early release (0.4), Apache 2.0.
+
+**[Try it in your browser](https://tula-solutions.github.io/tula-auth-and-user-management/playground/)** · [Docs](https://tula-solutions.github.io/tula-auth-and-user-management/) · [Source](https://github.com/Tula-Solutions/tula-auth-and-user-management) · [npm](https://www.npmjs.com/org/tula-tech)
+
+```sh
+bunx create-tula@latest
+```
+
+[`create-tula`](https://www.npmjs.com/package/create-tula) · [`react`](https://www.npmjs.com/package/@tula-tech/react) · [`nextjs`](https://www.npmjs.com/package/@tula-tech/nextjs) · [`core`](https://www.npmjs.com/package/@tula-tech/core) · [`admin`](https://www.npmjs.com/package/@tula-tech/admin) · [`cli`](https://www.npmjs.com/package/@tula-tech/cli) · [`mcp`](https://www.npmjs.com/package/@tula-tech/mcp) · [`config`](https://www.npmjs.com/package/@tula-tech/config) · [`contract`](https://www.npmjs.com/package/@tula-tech/contract)
 
 ### What I'm building
 
@@ -20,7 +24,6 @@ My [portfolio](https://tejaspinjala.github.io/) has a small neural network runni
 | --- | --- |
 | **[Closeline](https://github.com/Tula-Solutions/tula-closeline)** | A sales platform where a human rep and AI agents share one playbook, learned from deals already won. Every draft shows its evidence. |
 | **[Guildhall](https://github.com/tejaspinjala/tula)** | Runs a crew of AI agents like a company, with approvals and shared memory. You manage it from a pixel-art hall. |
-| **[Tula Auth](https://github.com/Tula-Solutions/tula-auth-and-user-management)** | Login you host yourself: passkeys, two-factor, single sign-on. Try it with `bunx create-tula@latest`. |
 | **[Robot to tank](https://tejaspinjala.github.io/#robot)** | A 3D model with 50 moving parts. Spin it and make it transform, in your browser. |
 | **RoboCrash** | A Roblox game where a wrecked truck gets back up as a giant robot. [Watch it](https://tejaspinjala.github.io/#robocrash). |
 
